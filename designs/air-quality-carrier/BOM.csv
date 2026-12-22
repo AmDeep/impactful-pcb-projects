@@ -1,0 +1,9 @@
+Reference,Quantity,Description,Manufacturer,MPN,Supplier,Supplier Part Number,Notes
+J1,1,1x5 2.54 mm through-hole header,Samtec,TSW-105-07-G-S,LCSC,C5993812,Host interface
+J2,1,1x5 2.54 mm through-hole header,Samtec,TSW-105-07-G-S,LCSC,C5993812,Use a cable adapter for the SPS30 JST ZH-5 lead
+J3,1,1x4 2.54 mm through-hole header,Samtec,TSW-104-20-G-S,LCSC,C6561576,For an SCD41 breakout module
+R1 R2,2,10 kOhm 1 percent 0603 resistor,Panasonic,ERJ3EKF1002V,LCSC,C191124,I2C pull-ups to 3.3 V
+C1,1,10 uF 16 V X7R 1206 capacitor,Samsung Electro-Mechanics,CL31B106KOHVPNE,LCSC,C472847,5 V bulk capacitance
+C2,1,100 nF 50 V X7R 0603 capacitor,Samsung Electro-Mechanics,CL10B104KB8WPNC,LCSC,C307348,3.3 V bypass
+EXT1,1,Particulate sensor module,Sensirion,SPS30,,,"External module; cable adapter required"
+EXT2,1,CO2 sensor breakout,Sensirion,SCD41 breakout,,,"External breakout; use the J3 pin order above"

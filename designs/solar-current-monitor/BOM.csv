@@ -1,0 +1,6 @@
+Reference,Quantity,Description,Manufacturer,MPN,Supplier,Supplier Part Number,Notes
+U1,1,36 V I2C current and power monitor,Texas Instruments,INA226AIDGSR,,,"VSSOP-10; verify the generated footprint against the package drawing"
+C1,1,100 nF 50 V X7R 0603 capacitor,Samsung Electro-Mechanics,CL10B104KB8WPNC,LCSC,C307348,Supply bypass capacitor
+J1,1,1x5 2.54 mm through-hole header,Samtec,TSW-105-07-G-S,LCSC,C5993812,Host interface
+J2,1,1x2 2.54 mm through-hole header,ZHOURI,PZ2.54-1*2,LCSC,C5360898,External low-current Kelvin sense wires only
+EXT1,1,5 mOhm four-terminal shunt rated at least 2 W,Select to suit the application,,"",,"External component; verify current, thermal rise, and Kelvin lead arrangement"

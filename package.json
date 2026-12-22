@@ -1,0 +1,19 @@
+{
+  "name": "impactful-pcb-projects",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "CERN-OHL-S-2.0",
+  "scripts": {
+    "build": "tsci build boards --all-images --kicad-project --disable-parts-engine",
+    "export:gerbers": "node scripts/export-gerbers.mjs",
+    "check": "node scripts/check-outputs.mjs",
+    "sync-exports": "node scripts/sync-exports.mjs",
+    "release-assets": "npm run build && npm run check && npm run export:gerbers && npm run sync-exports",
+    "dev": "tsci dev",
+    "start": "tsci dev"
+  },
+  "devDependencies": {
+    "tscircuit": "0.0.3383"
+  }
+}

@@ -1,0 +1,5 @@
+Reference,Quantity,Description,Manufacturer,MPN,Supplier,Supplier Part Number,Notes
+J1,1,1x4 2.54 mm through-hole header,Samtec,TSW-104-20-G-S,LCSC,C6561576,Host interface
+J2,1,1x4 2.54 mm through-hole header,Samtec,TSW-104-20-G-S,LCSC,C6561576,External module cable interface
+R1 R2,2,10 kOhm 1 percent 0603 resistor,Panasonic,ERJ3EKF1002V,LCSC,C191124,Optional I2C pull-ups; remove when redundant
+EXT1,1,Atlas EZO-pH or EZO-EC circuit,Atlas Scientific,EZO-pH or EZO-EC,,,"Choose one module; its probe is not part of this PCB"
