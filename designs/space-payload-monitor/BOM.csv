@@ -1,0 +1,8 @@
+Reference,Quantity,Description,Manufacturer,MPN,Supplier,Supplier Part Number,Notes
+U1,1,36 V I2C current and power monitor,Texas Instruments,INA226AIDGSR,,,"VSSOP-10; verify the generated footprint against the package drawing"
+C1,1,100 nF 50 V X7R 0603 capacitor,Samsung Electro-Mechanics,CL10B104KB8WPNC,LCSC,C307348,Supply bypass capacitor
+R1,1,10 kOhm 1 percent 0603 resistor,Panasonic,ERJ3EKF1002V,LCSC,C191124,NTC divider pull-up to 3.3 V
+J1,1,1x6 2.54 mm through-hole header,Samtec,TSW-106-07-G-S,,,"Host interface"
+J2 J3 J4,3,1x2 2.54 mm through-hole header,ZHOURI,PZ2.54-1*2,LCSC,C5360898,Kelvin sense, payload bus, and thermistor connections
+EXT1,1,Four-terminal current shunt,Select for the load and measurement range,,,,"External; only sense wires connect to J2"
+EXT2,1,10 kOhm NTC thermistor at 25 C,Select for the thermal range,,,,"External; connect to J4 and use its resistance curve"

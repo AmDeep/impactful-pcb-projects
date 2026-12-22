@@ -1,0 +1,9 @@
+Reference,Quantity,Description,Manufacturer,MPN,Supplier,Supplier Part Number,Notes
+J1,1,1x5 2.54 mm through-hole header,Samtec,TSW-105-07-G-S,LCSC,C5993812,Controller power and IMU signals
+J2,1,1x4 2.54 mm through-hole header,Samtec,TSW-104-20-G-S,LCSC,C6561576,Controller quadrature signals
+J3 J4,2,1x4 2.54 mm through-hole header,Samtec,TSW-104-20-G-S,LCSC,C6561576,Left and right encoder modules
+J5,1,1x5 2.54 mm through-hole header,Samtec,TSW-105-07-G-S,LCSC,C5993812,External IMU module
+R1 R2 R3 R4 R5 R6,6,10 kOhm 1 percent 0603 resistor,Panasonic,ERJ3EKF1002V,LCSC,C191124,Encoder and I2C pull-ups; remove if redundant
+C1,1,10 uF 16 V X7R 1206 capacitor,Samsung Electro-Mechanics,CL31B106KOHVPNE,LCSC,C472847,3.3 V local decoupling
+EXT1 EXT2,2,Quadrature encoder modules,Select 3.3 V-compatible modules,,,,"External; verify output type and pin order"
+EXT3,1,I2C IMU breakout,Select a 3.3 V-compatible module,,,,"External; verify power and pin order"

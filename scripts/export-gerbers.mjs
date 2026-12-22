@@ -6,6 +6,9 @@ const boards = [
   "solar-current-monitor",
   "air-quality-carrier",
   "water-quality-interface",
+  "wearable-health-sensor-carrier",
+  "robotics-encoder-imu-hub",
+  "space-payload-monitor",
 ]
 const cli = process.platform === "win32"
   ? "node_modules/.bin/tsci.cmd"

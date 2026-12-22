@@ -1,0 +1,7 @@
+Reference,Quantity,Description,Manufacturer,MPN,Supplier,Supplier Part Number,Notes
+J1,1,1x5 2.54 mm through-hole header,Samtec,TSW-105-07-G-S,LCSC,C5993812,Host interface
+J2,1,1x5 2.54 mm through-hole header,Samtec,TSW-105-07-G-S,LCSC,C5993812,External MAX30102-compatible breakout
+J3,1,1x4 2.54 mm through-hole header,Samtec,TSW-104-20-G-S,LCSC,C6561576,External TMP117-compatible breakout
+C1,1,10 uF 16 V X7R 1206 capacitor,Samsung Electro-Mechanics,CL31B106KOHVPNE,LCSC,C472847,3.3 V local decoupling
+EXT1,1,Optical pulse sensor breakout,Select a 3.3 V-compatible module,MAX30102-based,,,"External; verify power and pin order"
+EXT2,1,Temperature sensor breakout,Select a 3.3 V-compatible module,TMP117-based,,,"External; verify power and pin order"
